@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jannat Chhabra, UX Designer</title>
+<meta name="claude:search" content="Portfolio website of a London-based UX designer who trained as an architect, styled like an architecture monograph in warm stone and clay. It opens with construction lines drawing a name, a portrait revealed through an arch, case studies that stack as you scroll, a research process line, experience timeline and contact details. Also known as a UX portfolio or designer CV site.">
+<meta name="description" content="Jannat Chhabra is a London-based UX designer and registered architect. Research-led case studies: Vantage (MSc dissertation), NHS App redesign, Beyond Blueprints and Threads of Time. MSc UX Design (Distinction). Right to work in the UK.">
+<meta property="og:title" content="Jannat Chhabra, UX Designer">
+<meta property="og:description" content="UX designer and registered architect in London. Research-led case studies in human-AI interaction, healthcare, e-commerce and experience design.">
+<meta property="og:image" content="https://jannatchhabra08-glitch.github.io/Jannat_chhabra/img/og/home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath d=%22M10 60V32a22 22 0 0 1 44 0v28z%22 fill=%22%23b4532a%22/%3E%3C/svg%3E">
+<script>{const r=document.documentElement;try{const l=localStorage.getItem('jc-look');if(l&&l!=='folio')r.dataset.look=l}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('motion');setTimeout(()=>{if(!window.gsap)r.classList.remove('motion')},3000)}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="js/main.js"></script>
+<style>
+#intro{position:fixed;inset:0;z-index:300;background:var(--stone);display:none;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:var(--gut)}
+#intro svg{width:min(150px,30vw);height:auto;overflow:visible}
+#intro svg *{fill:none;stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
+#intro svg .c{stroke:var(--clay)}
+#intro .nm{font-family:var(--display);font-weight:340;font-size:clamp(40px,7vw,92px);letter-spacing:-.03em;line-height:1;text-align:center}
+#intro .nm em{color:var(--clay);font-weight:300}
+#intro .sub{font-size:14px;font-weight:600;color:var(--muted)}
+</style>
+</head>
+<body>
+</div>
+<div class="rules" aria-hidden="true"><div><i></i><i></i><i></i><i></i></div></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Jannat Chhabra, home"><svg viewBox="0 0 26 30" aria-hidden="true"><path d="M1 29V13a12 12 0 0 1 24 0v16z" fill="none" stroke="currentColor" style="color:var(--clay)" stroke-width="1.6"/><path d="M7 29V15a6 6 0 0 1 12 0v14" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><b>Jannat Chhabra</b><span>UX Designer</span></a>
+    <nav aria-label="Main"><ul class="nav">
+      <li><a href="#work">Work</a></li>
+      <li class="hide-s"><a href="#process">Process</a></li>
+      <li class="hide-xs"><a href="#about">About</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><button class="look" type="button" aria-label="Change theme"><span class="sw" aria-hidden="true"><i style="background:var(--stone)"></i><i style="background:var(--clay)"></i></span><span class="nm">Theme</span></button></li>
+      <li><a class="cta" href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main id="main">
+<style>
+.hero{padding-block:clamp(40px,6vw,88px) clamp(72px,8vw,120px)}
+.hero .g{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px 72px;align-items:end}
+.hero h1{margin-bottom:30px}
+.hero .lede{max-width:52ch}
+.hero .facts{margin-top:clamp(48px,6vw,80px)}
+.hero-fig{position:relative;padding:0 0 46px 46px;justify-self:end;width:min(100%,460px)}
+.hero-fig .arch{aspect-ratio:4/5;background:linear-gradient(180deg,var(--pb),var(--sand))}
+.hero-fig .arch img{object-position:50% 8%}
+.dim{position:absolute;color:var(--muted);font-size:12.5px;font-weight:700}
+.dim i{position:absolute;background:var(--ink)}
+.dim i::before,.dim i::after{content:"";position:absolute;background:var(--ink)}
+.dim-v{left:12px;top:0;bottom:46px;width:12px}
+.dim-v i{left:5px;top:0;bottom:0;width:1px;transform-origin:top}
+.dim-v i::before,.dim-v i::after{left:-5px;width:11px;height:1px}
+.dim-v i::before{top:0}.dim-v i::after{bottom:0}
+.dim-v span{position:absolute;left:-6px;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;background:var(--stone);padding:0 8px}
+.dim-h{left:46px;right:0;bottom:12px;height:12px}
+.dim-h i{top:5px;left:0;right:0;height:1px;transform-origin:left;background:var(--clay)}
+.dim-h i::before,.dim-h i::after{top:-5px;height:11px;width:1px;background:var(--clay)}
+.dim-h i::before{left:0}.dim-h i::after{right:0}
+.dim-h span{position:absolute;left:50%;top:-4px;transform:translate(-50%,-50%);white-space:nowrap;background:var(--stone);padding:0 8px;color:var(--clay)}
+.badge{position:absolute;right:-8px;top:18%;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px 10px 14px;font-size:13.5px;font-weight:700;box-shadow:0 16px 30px -16px rgba(40,30,20,.35);display:flex;align-items:center;gap:8px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3f9b62;box-shadow:0 0 0 4px rgba(63,155,98,.18)}
+@media(max-width:860px){.hero .g{grid-template-columns:1fr}.hero-fig{justify-self:start;width:min(88%,380px);order:-1}.badge{right:-12px}}
+</style>
+<section class="hero" aria-labelledby="hi">
+  <div class="wrap">
+    <div class="g">
+      <div>
+        <p class="kicker" data-hero-fade>UX designer · Registered architect · London</p>
+        <h1 id="hi" data-split="hero">Designing digital spaces people <em>understand.</em></h1>
+        <p class="lede" data-hero-fade>I'm Jannat, a UX and product designer with an MSc (Distinction) and a background as a registered architect. I find where people get lost with research, design the fix in Figma and prove it with usability testing.</p>
+        <div class="btns" data-hero-fade>
+          <a class="btn solid mag" href="#work">View case studies <span class="arr">→</span></a>
+          <a class="btn mag" href="cv.html">Read my CV</a>
+        </div>
+      </div>
+      <div class="hero-fig">
+        <div class="arch" data-arch="hero"><img src="img/me/jannat.webp" alt="Portrait of Jannat Chhabra" width="800" height="963" fetchpriority="high"></div>
+        <div class="dim dim-v" aria-hidden="true"><i></i><span>Architecture 2018–25</span></div>
+        <div class="dim dim-h" aria-hidden="true"><i></i><span>UX design 2025 →</span></div>
+        <span class="badge" data-hero-fade><i></i>Open to UX roles</span>
+      </div>
+    </div>
+    <dl class="facts" data-hero-fade>
+      <div><dt>Education</dt><dd>MSc UX Design, Distinction<br>University of Brighton</dd></div>
+      <div><dt>Right to work</dt><dd>2-year UK Graduate visa<br>No sponsorship needed</dd></div>
+      <div><dt>Looking for</dt><dd>UX Designer, Product Designer<br>or UX Researcher roles</dd></div>
+      <div><dt>Currently</dt><dd>UX Intern<br>Zouma Consulting</dd></div>
+    </dl>
+  </div>
+</section>
+
+
+<style>
+.plates{display:grid;gap:28px}
+.plate{position:sticky;top:96px}
+.plate:nth-child(2){top:112px}.plate:nth-child(3){top:128px}.plate:nth-child(4){top:144px}
+.plate-in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);min-height:min(640px,calc(100vh - 140px));border-radius:28px;overflow:hidden;background:var(--paper);border:1px solid var(--line);transform-origin:50% 0;text-decoration:none;color:inherit;will-change:transform}
+.plate.p2 .plate-in{background:var(--sand)}
+.plate.p1 .pic.shot{background:var(--pa)}
+.plate.p3 .pic.duo{background:linear-gradient(180deg,var(--pc),var(--pd))}
+.plate.p3 .plate-in,.plate.p4 .plate-in{background:var(--char);color:var(--on-char);border-color:transparent}
+.plate.p4 .plate-in{background:var(--char2)}
+.plate .txt{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;gap:18px}
+.plate .meta{font-size:14px;font-weight:600;color:var(--muted);display:flex;gap:8px 18px;flex-wrap:wrap}
+.plate.p3 .meta,.plate.p4 .meta,.plate.p3 .sum,.plate.p4 .sum{color:var(--char-muted)}
+.plate h3{font-family:var(--display);font-weight:340;font-variation-settings:"opsz" 144;font-size:clamp(40px,4.6vw,68px);line-height:.98;letter-spacing:-.03em}
+.plate .sum{color:var(--muted);margin:0;max-width:46ch}
+.plate .res{margin-top:auto;display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+.plate.p3 .res,.plate.p4 .res{border-color:var(--char-line)}
+.plate .res b{font-family:var(--display);font-weight:300;font-size:clamp(44px,5vw,72px);line-height:.85;letter-spacing:-.04em;color:var(--clay)}
+.plate.p3 .res b,.plate.p4 .res b{color:var(--accent2)}
+.plate .res span{font-size:15px;max-width:26ch;line-height:1.45}
+.plate .go{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15.5px}
+.plate .go i{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-style:normal;transition:background .4s,color .4s,transform .5s var(--ease)}
+.plate-in:hover .go i{background:var(--clay);border-color:var(--clay);color:#fff;transform:rotate(-45deg)}
+.plate .pic{position:relative;overflow:hidden;background:var(--pa)}
+.plate .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plate .pic.duo{display:flex;align-items:flex-end;justify-content:center;gap:5%;padding:10% 8% 0;background:linear-gradient(180deg,var(--pa),var(--pb))}
+.plate.p2 .pic.duo{background:linear-gradient(180deg,var(--pb),var(--pa))}
+.plate .pic.duo img{position:relative;inset:auto;width:42%;height:auto;object-fit:contain;border-radius:20px 20px 0 0;box-shadow:0 24px 50px -20px rgba(40,30,20,.5)}
+.plate .pic.duo img+img{margin-bottom:10%}
+.plate .pic.shot{padding:9% 0 9% 9%;background:var(--pc)}
+.plate.p4 .pic.shot{background:var(--pd)}
+.plate .pic.shot img{position:relative;height:100%;object-fit:cover;object-position:left top;border-radius:12px 0 0 12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+@media(max-width:860px){.plate{position:relative;top:0!important}.plate-in{grid-template-columns:1fr;min-height:0}.plate .pic{aspect-ratio:4/3;order:-1}.plate .pic.shot{padding:7% 0 7% 7%}}
+</style>
+<section class="band" id="work" aria-labelledby="work-h" style="padding-top:clamp(56px,7vw,96px)">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="work-h" data-split>Selected <em>case studies</em></h2>
+      <p class="lede" data-fade>Four projects, including my MSc dissertation, from research to tested prototype. Each one shows the questions I asked, the evidence I gathered and the decisions it led to.</p>
+    </div>
+    <div class="plates">
+      <article class="plate p1"><a class="plate-in" href="work/vantage.html" data-cursor="View">
+        <div class="txt">
+          <p class="meta"><span>MSc dissertation</span><span>Human-AI interaction</span><span>Solo · 2025–26</span></p>
+          <h3>Vantage</h3>
+          <p class="sum">AI chat is a poor place to compare options. My dissertation tested a spatial canvas where goals, options and evidence sit side by side, with visible AI confidence and priorities you control. Grounded in 48 sources, a survey, interviews and a working prototype.</p>
+          <p class="own"><b>My role</b> · Solo: research, interaction design, prototype and evaluation</p>
+          <div class="res"><b>91.9</b><span>mean SUS from four testers, against an industry average of 68</span></div>
+          <span class="go">Read case study <i>→</i></span>
+        </div>
+        <div class="pic shot"><img src="img/vantage/canvas.webp" alt="" loading="lazy" width="2400" height="1360"></div>
+      </a></article>
+      <article class="plate p2"><a class="plate-in" href="work/nhs-app.html" data-cursor="View">
+        <div class="txt">
+          <p class="meta"><span>Healthcare</span><span>iOS app redesign</span><span>Solo · 2025–26</span></p>
+          <h3>NHS App redesign</h3>
+          <p class="sum">The app mirrored how the NHS is organised, not how patients think. I diagnosed why with four research methods, rebuilt the information architecture around patient goals and redesigned eight core journeys.</p>
+          <p class="own"><b>My role</b> · Solo: research, information architecture, UI and usability testing</p>
+          <div class="res"><b>89–96%</b><span>task completion after redesign, up from 44–61% across five core tasks</span></div>
+          <span class="go">Read case study <i>→</i></span>
+        </div>
+        <div class="pic duo"><img src="img/nhs/home-dashboard.webp" alt="" loading="lazy" width="393" height="852"><img src="img/nhs/test-results.webp" alt="" loading="lazy" width="393" height="852"></div>
+      </a></article>
+      <article class="plate p3"><a class="plate-in" href="work/beyond-blueprints.html" data-cursor="View">
+        <div class="txt">
+          <p class="meta"><span>Interior design · e-commerce</span><span>iOS app</span><span>Solo · 2025–26</span></p>
+          <h3>Beyond Blueprints</h3>
+          <p class="sum">People choose tiles in one app, paint in another and furniture in a third, and can't see them together. I designed one app to compare brands, preview them in your room and buy in one checkout.</p>
+          <p class="own"><b>My role</b> · Solo: research, UX and UI, 40-screen prototype</p>
+          <div class="res"><b>91%</b><span>of 26 surveyed users said they would use a single cart across brands</span></div>
+          <span class="go">Read case study <i>→</i></span>
+        </div>
+        <div class="pic duo"><img src="img/bb/room-preview.webp" alt="" loading="lazy" width="786" height="1704"><img src="img/bb/hold-swap.webp" alt="" loading="lazy" width="786" height="1704"></div>
+      </a></article>
+      <article class="plate p4"><a class="plate-in" href="work/threads-of-time.html" data-cursor="View">
+        <div class="txt">
+          <p class="meta"><span>Experience design</span><span>Hybrid escape room</span><span>Team of 6 · 2026</span></p>
+          <h3>Threads of Time</h3>
+          <p class="sum">Statistics about fast fashion don't change behaviour. Our team built a 60-minute escape room that lets players feel it. I led all user testing and built two of the puzzle interfaces.</p>
+          <p class="own"><b>My role</b> · User testing lead and puzzle UI developer, team of 6</p>
+          <div class="res"><b>24</b><span>players across four test sessions, which led to changes in all five puzzles</span></div>
+          <span class="go">Read case study <i>→</i></span>
+        </div>
+        <div class="pic shot"><img src="img/threads/p3-social-feed.webp" alt="" loading="lazy" width="2400" height="1358"></div>
+      </a></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.strip{padding-block:clamp(64px,8vw,110px);overflow:hidden;overflow:clip;background:var(--char);color:var(--on-char);color-scheme:dark}
+.strip .top-row{width:100%;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,48px)}
+.strip h2 em{color:var(--accent2)}
+.strip .hint{color:var(--char-muted);font-size:15px;margin:0}
+.strip-track{display:flex;gap:28px;align-items:flex-end;padding-inline:var(--gut);overflow-x:auto;scrollbar-width:none;will-change:transform}
+.strip-track::-webkit-scrollbar{display:none}
+.strip-track figure{flex:0 0 auto;margin:0}
+.strip-track img{border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);height:clamp(240px,40vh,440px);width:auto}
+.strip-track .ph img{border-radius:24px;height:clamp(300px,50vh,540px)}
+.strip-track figcaption{color:var(--char-muted)}
+.strip.pinned{padding:0}
+.strip.pinned .pin{height:var(--pinh)}
+.strip.pinned .stick{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.strip.pinned .strip-track{overflow:visible}
+</style>
+<section class="strip" aria-labelledby="strip-h">
+  <div class="pin"><div class="stick">
+    <div class="wrap top-row"><h2 id="strip-h" data-split>Inside the <em>work</em></h2><p class="hint">Screens from all four projects. Keep scrolling.</p></div>
+    <div class="strip-track" tabindex="0" aria-label="Screens from the case studies">
+      <figure><img data-zoom src="img/vantage/canvas.webp" alt="Vantage decision canvas" loading="lazy" width="2400" height="1360"><figcaption>Vantage · decision canvas</figcaption></figure>
+      <figure class="ph"><img data-zoom src="img/nhs/home-dashboard.webp" alt="NHS App personalised home" loading="lazy" width="393" height="852"><figcaption>NHS App · home</figcaption></figure>
+      <figure class="ph"><img data-zoom src="img/bb/room-preview.webp" alt="Beyond Blueprints room preview" loading="lazy" width="786" height="1704"><figcaption>Beyond Blueprints · preview</figcaption></figure>
+      <figure><img data-zoom src="img/threads/p2-production.webp" alt="Threads of Time factory puzzle" loading="lazy" width="2400" height="1353"><figcaption>Threads of Time · stage 2</figcaption></figure>
+      <figure><img data-zoom src="img/vantage/read-view.webp" alt="Vantage read view briefing" loading="lazy" width="2400" height="1365"><figcaption>Vantage · read view</figcaption></figure>
+      <figure class="ph"><img data-zoom src="img/nhs/vitamin-d.webp" alt="NHS App test result in plain language" loading="lazy" width="393" height="852"><figcaption>NHS App · results</figcaption></figure>
+      <figure class="ph"><img data-zoom src="img/bb/cart.webp" alt="Beyond Blueprints cart across brands" loading="lazy" width="786" height="1704"><figcaption>Beyond Blueprints · one cart</figcaption></figure>
+      <figure><img data-zoom src="img/threads/p5-circular-vault.webp" alt="Threads of Time circular economy puzzle" loading="lazy" width="2400" height="1362"><figcaption>Threads of Time · stage 5</figcaption></figure>
+    </div>
+  </div></div>
+</section>
+
+<style>
+.proc{position:relative}
+.proc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.proc-line{position:absolute;left:0;right:0;top:9px;height:1px;background:var(--line)}
+.proc-line i{position:absolute;inset:0;background:var(--clay);transform-origin:left}
+.proc li{position:relative;padding-top:44px}
+.proc li::before{content:"";position:absolute;top:2px;left:0;width:15px;height:15px;border-radius:50%;border:1px solid var(--ink);background:var(--stone);transition:background .5s,border-color .5s,transform .5s var(--ease)}
+.proc li.on::before,.no-motion .proc li::before{background:var(--clay);border-color:var(--clay);transform:scale(1.15)}
+.proc h3{font-family:var(--display);font-weight:400;font-size:30px;letter-spacing:-.015em;margin-bottom:10px}
+.proc p{font-size:15px;color:var(--muted);margin:0 0 14px}
+.proc .ex{font-size:14px;border-top:1px solid var(--line);padding-top:12px;color:var(--ink)}
+.proc .ex b{color:var(--clay)}
+html:not(.motion) .proc li::before{background:var(--clay);border-color:var(--clay)}
+html:not(.motion) .proc-line i{transform:none}
+@media(max-width:960px){.proc{padding-left:36px}.proc-list{grid-template-columns:1fr;gap:8px}.proc-line{left:7px;right:auto;top:0;bottom:0;width:1px;height:auto}.proc-line i{transform-origin:top}.proc li{padding-top:0;padding-bottom:24px}.proc li::before{left:-36px;top:8px}}
+</style>
+<style>
+.statement{padding-block:clamp(64px,9vw,128px);border-top:1px solid var(--line)}
+.statement p{font-family:var(--display);font-weight:320;font-variation-settings:"opsz" 96;font-size:clamp(28px,3.6vw,52px);line-height:1.18;letter-spacing:-.02em;max-width:26ch;margin:0}
+.statement .g{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px 48px}
+@media(max-width:860px){.statement .g{grid-template-columns:1fr}}
+</style>
+<section class="statement" aria-label="Approach">
+  <div class="wrap g">
+    <p class="kicker" style="font-family:var(--text);font-size:14px;letter-spacing:0">Why architecture</p>
+    <p data-words>Buildings taught me that good design is felt before it is noticed: an entrance you find without thinking, a staircase that invites you up. I bring that clarity to apps and services, starting with research and proving it with testing.</p>
+  </div>
+</section>
+
+<style>
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:clamp(18px,2.4vw,30px);white-space:nowrap;user-select:none}
+.marquee-track{display:inline-flex;will-change:transform}
+.marquee span{font-family:var(--display);font-weight:300;font-style:italic;font-size:clamp(34px,5vw,72px);letter-spacing:-.02em;padding-right:.5em;display:inline-flex;align-items:center;gap:.5em}
+.marquee span::after{content:"";width:.32em;height:.38em;border-radius:999px 999px 0 0;background:var(--clay);display:inline-block}
+html:not(.motion) .marquee-track{flex-wrap:wrap;white-space:normal}
+</style>
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>User research</span><span>Information architecture</span><span>Usability testing</span><span>Human-AI interaction</span><span>Accessibility</span><span>Prototyping</span><span>User research</span><span>Information architecture</span><span>Usability testing</span><span>Human-AI interaction</span><span>Accessibility</span><span>Prototyping</span></div></div>
+
+<section class="band sand" id="process" aria-labelledby="proc-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="proc-h" data-split>Evidence first, <em>then design</em></h2>
+      <p class="lede" data-fade>I follow a human-centred cycle (ISO 9241-210 and the Double Diamond), and I choose methods to fit the question. Each step below links to where I used it.</p>
+    </div>
+    <div class="proc">
+      <span class="proc-line" aria-hidden="true"><i></i></span>
+      <ol class="proc-list">
+      <li><h3>Discover</h3><p>Surveys, interviews, desk research and competitor analysis to learn how people behave now.</p><p class="ex"><b>Vantage:</b> 48 sources, a survey of 15 and 3 interviews</p></li>
+      <li><h3>Define</h3><p>Personas, task models, POV and How Might We statements, and measurable requirements.</p><p class="ex"><b>Threads:</b> 7 POVs, 7 HMWs, 7 learning goals</p></li>
+      <li><h3>Structure</h3><p>Information architecture, user flows and wireframes before any visual design.</p><p class="ex"><b>Beyond Blueprints:</b> three entry routes, one checkout</p></li>
+      <li><h3>Prototype</h3><p>Design systems and hi-fi prototypes in Figma, or working builds with AI tools.</p><p class="ex"><b>Vantage:</b> a working build, because Figma can't re-rank options live</p></li>
+      <li><h3>Evaluate</h3><p>Think-aloud and task-based testing, SUS and heuristic review, then changes tied to findings.</p><p class="ex"><b>NHS:</b> SUS 51.5 (Grade D) → Grade C</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="research" aria-labelledby="res-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="res-h" data-split>Research <em>at a glance</em></h2>
+      <p class="lede" data-fade>Which methods I used where, and how many people took part. Hover any mark for detail.</p>
+    </div>
+    <div class="split even">
+      <figure class="chart"><div class="chart-h"><h3>Methods by project</h3></div><div class="mm" data-chart="mm" role="table" aria-label="Research methods used in each project"><span class="hd">Method</span><span class="hd">Vantage</span><span class="hd">NHS</span><span class="hd">Blueprints</span><span class="hd">Threads</span><span class="m">Literature review</span><span class="y" data-tip="Literature review · Vantage"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Literature review · Blueprints"><i aria-label="used"></i></span><span class="y" data-tip="Literature review · Threads"><i aria-label="used"></i></span><span class="m">Competitor analysis</span><span class="y" data-tip="Competitor analysis · Vantage"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Competitor analysis · Blueprints"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Survey</span><span class="y" data-tip="Survey · Vantage"><i aria-label="used"></i></span><span class="y" data-tip="Survey · NHS"><i aria-label="used"></i></span><span class="y" data-tip="Survey · Blueprints"><i aria-label="used"></i></span><span class="y" data-tip="Survey · Threads"><i aria-label="used"></i></span><span class="m">Interviews</span><span class="y" data-tip="Interviews · Vantage"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Interviews · Threads"><i aria-label="used"></i></span><span class="m">Personas</span><span class="y" data-tip="Personas · Vantage"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Personas · Blueprints"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Task-based testing</span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Task-based testing · NHS"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Think-aloud testing</span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Think-aloud testing · Blueprints"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Heuristic evaluation</span><span class="y" data-tip="Heuristic evaluation · Vantage"><i aria-label="used"></i></span><span class="y" data-tip="Heuristic evaluation · NHS"><i aria-label="used"></i></span><span class="y" data-tip="Heuristic evaluation · Blueprints"><i aria-label="used"></i></span><span class="y" data-tip="Heuristic evaluation · Threads"><i aria-label="used"></i></span><span class="m">System Usability Scale</span><span class="y" data-tip="System Usability Scale · Vantage"><i aria-label="used"></i></span><span class="y" data-tip="System Usability Scale · NHS"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Product reaction cards</span><span class="y" data-tip="Product reaction cards · Vantage"><i aria-label="used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="m">Group observation</span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="n"><i aria-label="not used"></i></span><span class="y" data-tip="Group observation · Threads"><i aria-label="used"></i></span></div></figure>
+      <figure class="chart"><div class="chart-h"><h3>People in the research</h3><p>98 participants in total</p></div><ul class="pbars" data-chart="pbars"><li><span>Vantage</span><span class="st"><i class="s" style="--w:48.4%" data-tip="Vantage: 15 survey"></i><i class="v" style="--w:9.7%" data-tip="Vantage: 3 interviews"></i><i class="t" style="--w:12.9%" data-tip="Vantage: 4 usability tests"></i></span><b>22</b></li><li><span>NHS App</span><span class="st"><i class="s" style="--w:58.1%" data-tip="NHS App: 18 survey"></i></span><b>18</b></li><li><span>Beyond Blueprints</span><span class="st"><i class="s" style="--w:83.9%" data-tip="Beyond Blueprints: 26 survey"></i><i class="t" style="--w:16.1%" data-tip="Beyond Blueprints: 5 think-aloud tests"></i></span><b>31</b></li><li><span>Threads of Time</span><span class="st"><i class="v" style="--w:9.7%" data-tip="Threads of Time: 3 interviews"></i><i class="t" style="--w:77.4%" data-tip="Threads of Time: 24 test players"></i></span><b>27</b></li></ul><p class="legend" style="margin-top:18px"><span><i style="background:var(--clay)"></i>Survey</span><span><i style="background:var(--ink)"></i>Interviews</span><span><i style="background:color-mix(in srgb,var(--clay) 45%,var(--paper))"></i>Usability testing</span></p>
+        <p class="chart-note">Numbers come from each project's report. Where the same people took part in more than one stage, they're counted once per stage.</p></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.proof{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.proof li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr) minmax(0,2fr);gap:8px 40px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.proof b{font-family:var(--display);font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.01em;line-height:1.15}
+.proof span{color:var(--muted)}
+.proof a{font-weight:700;font-size:15px;justify-self:end;white-space:nowrap}
+@media(max-width:860px){.proof li{grid-template-columns:1fr}.proof a{justify-self:start}}
+</style>
+<section class="band" id="fit" aria-labelledby="fit-h" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="fit-h" data-split>What I bring to a <em>product team</em></h2>
+      <p class="lede" data-fade>The skills UK UX and product design roles ask for, each with the evidence behind it.</p>
+    </div>
+    <ul class="proof" data-stagger>
+      <li><b>User research</b><span>Surveys, interviews, think-aloud and task-based testing with 98 participants across four projects</span><a href="#research">See the data →</a></li>
+      <li><b>Usability testing and metrics</b><span>Task completion up from 44–61% to 89–96% in the NHS App redesign; a mean SUS of 91.9 for Vantage</span><a href="work/nhs-app.html">NHS App →</a></li>
+      <li><b>Information architecture</b><span>Rebuilt the NHS App around patient goals; three entry routes that meet in one checkout for Beyond Blueprints</span><a href="work/beyond-blueprints.html">Blueprints →</a></li>
+      <li><b>Interaction and UI design</b><span>40+ screens across 8 NHS journeys, and a 40-screen prototype with 9 flows for Beyond Blueprints</span><a href="work/nhs-app.html">See the screens →</a></li>
+      <li><b>Design systems</b><span>A component library on an 8px grid for the NHS App; a small, rule-based system for Vantage with light and dark themes</span><a href="work/vantage.html#kd">Vantage system →</a></li>
+      <li><b>Accessibility and inclusive design</b><span>Meaning never by colour alone, plain language for second-language players, WCAG 2.2 AA as the bar for public sector work</span><a href="work/threads-of-time.html#kd">Threads →</a></li>
+      <li><b>Collaboration</b><span>User testing lead in a team of six; led design and delivery on 15+ architecture and interior projects, from brief to handover</span><a href="#experience">Experience →</a></li>
+      <li><b>Designing with and for AI</b><span>A dissertation on trust in AI decision support, and working prototypes built with AI from my own specifications</span><a href="#ai">How I use AI →</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band sand" id="ai" aria-labelledby="ai-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="ai-h" data-split>How I use <em>AI</em></h2>
+      <p class="lede" data-fade>AI helps me build faster. It doesn't do my thinking. In every case study I say exactly where I used it.</p>
+    </div>
+    <div class="ai2" data-stagger>
+      <div class="dark"><h3>Where I use it</h3><ul>
+        <li><b>Working prototypes</b><span>AI generated the code for Vantage and for two Threads of Time puzzle interfaces from my prompts and specifications, so testers could use real logic, not a click-through.</span></li>
+        <li><b>Speed, not answers</b><span>Getting from a design to a working build quickly leaves more time for research and iteration.</span></li>
+      </ul></div>
+      <div><h3>Where I don't</h3><ul>
+        <li><b>Research</b><span>Research questions, surveys, interviews and test plans are mine.</span></li>
+        <li><b>Analysis</b><span>I analyse the survey data, transcripts and test results myself.</span></li>
+        <li><b>Decisions</b><span>Interaction design, trade-offs and evaluation are my own work.</span></li>
+      </ul><a class="lk" href="work/vantage.html">Read the AI trust research →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band night" aria-labelledby="num-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="num-h" data-split>In <em>numbers</em></h2>
+      <p class="lede" data-fade>What I bring from architectural practice and UX research.</p>
+    </div>
+    <div class="nums" data-stagger>
+      <div class="num"><b data-count="98">98</b><span>Research participants across surveys, interviews and tests</span></div>
+      <div class="num"><b data-count="11">11</b><span>Research and evaluation methods, from literature reviews to SUS</span></div>
+      <div class="num"><b data-count="48">48</b><span>Peer-reviewed sources behind my dissertation</span></div>
+      <div class="num"><b data-count="15" data-suffix="+">15+</b><span>Buildings and interiors delivered as an architect</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about .portrait{aspect-ratio:3/4;max-width:420px}
+.about .portrait img{object-position:50% 10%}
+.gave{list-style:none;margin:36px 0 0;padding:0;border-top:1px solid var(--line)}
+.gave li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 28px;padding:18px 0;border-bottom:1px solid var(--line)}
+.gave b{font-family:var(--display);font-weight:400;font-size:22px;letter-spacing:-.01em;line-height:1.2}
+.gave span{color:var(--muted);font-size:15.5px}
+@media(max-width:600px){.gave li{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" aria-labelledby="about-h">
+  <div class="wrap split">
+    <div class="sticky">
+      <p class="kicker" data-fade>About</p>
+      <h2 id="about-h" data-split>From site visits to <em>usability tests</em></h2>
+    </div>
+    <div class="prose">
+      <p class="lede" data-fade>I'm a registered architect from India. Between 2023 and 2025 I led design and delivery on more than fifteen residential, commercial and interior projects, then moved to the UK for an MSc in User Experience Design at the University of Brighton, which I completed with distinction.</p>
+      <p data-fade>In practice I learned that people rarely tell you what is wrong with a space. You watch where they hesitate. UX gave me methods to do that rigorously, with surveys, interviews, task-based testing and usability metrics, and to show the impact of a design change instead of arguing for it.</p>
+      <p data-fade>Today I'm a full-time UX intern at Zouma Consulting, designing the UI of the company website and researching what its users respond to. I'm looking for a full-time UX, product design or UX research role in the UK. I've applied for a two-year Graduate visa, so no sponsorship is needed for the next two years.</p>
+      <ul class="gave" data-stagger>
+        <li><b>Spatial reasoning</b><span>becomes information architecture: how people orient themselves, move and find their way back.</span></li>
+        <li><b>Client briefs</b><span>become stakeholder management: asking the uncomfortable question when a brief doesn't serve its users.</span></li>
+        <li><b>Building constraints</b><span>become feasibility: designs that respect budgets, technology and deadlines.</span></li>
+        <li><b>Site delivery</b><span>becomes ownership: seeing work through to handover, not just to the presentation.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);margin-top:clamp(64px,8vw,104px)}
+.skills>div{padding:24px 28px 0 0}
+.skills>div+div{padding-left:28px;border-left:1px solid var(--line)}
+.skills h3{margin-bottom:12px}
+.skills ul{list-style:none;margin:0;padding:0;columns:2;column-gap:20px;font-size:15.5px}
+.skills li{padding:4px 0;break-inside:avoid}
+@media(max-width:860px){.skills{grid-template-columns:1fr}.skills>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:22px}}
+</style>
+<section class="band sand" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="exp-h" data-split>Experience and <em>education</em></h2>
+      <p class="lede" data-fade>Client-facing work since 2023, UX since 2025.</p>
+    </div>
+    <div class="tl">
+      <span class="tl-spine" aria-hidden="true"><i></i></span>
+      <ol class="tl-list">
+      <li class="tl-item"><span class="when">Jul 2026 – now</span><div><h3>UX Intern <span class="tag">Current</span></h3><p class="org">Zouma Consulting Services Pvt Ltd · full-time, working UK hours</p><ul><li>Designing the UI of the company website.</li><li>Researching and analysing what users like and respond to on the site, to guide design decisions.</li></ul></div></li>
+      <li class="tl-item"><span class="when">2025 – 2026</span><div><h3>MSc User Experience Design, Distinction</h3><p class="org">University of Brighton</p><ul><li>Dissertation: Vantage, a spatial workspace for AI-assisted decisions (working prototype, mean SUS 91.9).</li><li>Projects in healthcare, e-commerce and experience design, each taken from research to a tested prototype.</li></ul></div></li>
+      <li class="tl-item"><span class="when">May – Sep 2025</span><div><h3>Associate Architect</h3><p class="org">Grid My Home, India</p><ul><li>Ran residential and commercial projects from the first client call to finished drawings.</li><li>Designed and built the company website (concept, information architecture, copy and code), my first UX project for real users.</li></ul></div></li>
+      <li class="tl-item"><span class="when">Jan – May 2025</span><div><h3>Architect &amp; Interior Designer</h3><p class="org">ARCOP Associates, India</p><ul><li>Produced design and technical drawings for large commercial and institutional buildings, working with engineers and consultants.</li></ul></div></li>
+      <li class="tl-item"><span class="when">Jul 2023 – Dec 2024</span><div><h3>Architect &amp; Interior Designer</h3><p class="org">Studio Bipolar, India</p><ul><li>Led design and on-site delivery for 15+ projects, from brief to handover.</li><li>Ran client meetings and mentored junior designers.</li></ul></div></li>
+      <li class="tl-item"><span class="when">2018 – 2023</span><div><h3>Bachelor of Architecture</h3><p class="org">DCRUST, India · Registered with the Council of Architecture, India (2023)</p></div></li>
+      </ol>
+    </div>
+    <div class="skills" data-stagger>
+      <div><h3>Research</h3><ul><li>User interviews</li><li>Surveys</li><li>Task-based testing</li><li>Think-aloud</li><li>Heuristic evaluation</li><li>SUS</li><li>Personas</li><li>Journey mapping</li><li>Competitor analysis</li><li>Literature review</li></ul></div>
+      <div><h3>Design</h3><ul><li>Information architecture</li><li>User flows</li><li>Wireframing</li><li>Hi-fi prototyping</li><li>Design systems</li><li>Accessibility (WCAG)</li><li>Inclusive design</li><li>Figma</li><li>FigJam</li><li>Framer</li></ul></div>
+      <div><h3>Build and practice</h3><ul><li>Claude</li><li>Lovable</li><li>Vibe coding</li><li>AutoCAD</li><li>Revit</li><li>SketchUp</li><li>Stakeholder management</li><li>Client presentations</li><li>Mentoring</li></ul></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot night" id="contact">
+  <div class="wrap">
+    <p class="kicker">Contact</p>
+    <h2 data-split>Let's design something people <em>understand.</em></h2>
+    <div class="g">
+      <div>
+        <p class="lede">I'm open to UX Designer, Product Designer and UX Researcher roles in the UK, including graduate schemes. I've applied for a two-year Graduate visa, so no sponsorship is needed. The quickest way to reach me is email.</p>
+        <div class="btns"><a class="btn solid mag" href="mailto:Jannat.chhabraaa@gmail.com">Email me <span class="arr">→</span></a><a class="btn mag" href="https://www.linkedin.com/in/jannat-chhabra">LinkedIn</a></div>
+      </div>
+      <dl>
+        <dt>Email</dt><dd><a href="mailto:Jannat.chhabraaa@gmail.com">Jannat.chhabraaa@gmail.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+447440417699">+44 7440 417699</a></dd>
+        <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jannat-chhabra">linkedin.com/in/jannat-chhabra</a></dd>
+        <dt>Based in</dt><dd>London, UK</dd>
+      </dl>
+    </div>
+    <div class="base"><span>© 2026 Jannat Chhabra</span><span><a href="cv.html">CV</a> · <a href="Jannat_Chhabra_UX_CV.pdf" download>CV (PDF)</a></span></div>
+    <div class="wordmark" aria-hidden="true" data-wordmark>Jannat <em>Chhabra</em></div>
+  </div>
+</footer>
+</body>
+</html>
